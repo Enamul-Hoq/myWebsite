@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-16",
+  "updated": "2026-11-23",
   "note": "Entries with \"pinned\": true are hand-written and are never overwritten by the updater. Everything else may be added or refreshed automatically from OpenAlex.",
   "publications": [
     {
@@ -70,7 +70,7 @@
       "firstAuthor": false,
       "doi": "10.1097/01.ccm.0001185368.18997.a2",
       "url": "https://doi.org/10.1097/01.ccm.0001185368.18997.a2",
-      "citations": 0,
+      "citations": 1,
       "tags": []
     },
     {
