@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "note": "Entries with \"pinned\": true are hand-written and are never overwritten by the updater. Everything else may be added or refreshed automatically from OpenAlex.",
   "publications": [
     {
@@ -37,7 +37,8 @@
         "Vision-language"
       ],
       "url": "https://arxiv.org/abs/2605.00893",
-      "qr": "rgg2026"
+      "qr": "rgg2026",
+      "doi": "10.48550/arxiv.2605.00893"
     },
     {
       "id": "midl-2026-virtual-eyes",
@@ -55,7 +56,25 @@
       "tags": [
         "Screening CT",
         "Quality control"
-      ]
+      ],
+      "citations": 1,
+      "doi": "10.48550/arxiv.2512.24294"
+    },
+    {
+      "id": "w7163885587",
+      "pinned": false,
+      "source": "openalex",
+      "title": "When is 3D Worth It? A Resource-Performance Frontier for CNNs and Transformers in Lung CT",
+      "authors": "Md. Enamul Hoq, Sharafat Hossain, Imraul Emmaka, Linda J. Larson‐Prior, Lawrence Tarbox, Jonathan P. Bona, Donald Johann Jr. and Fred Prior",
+      "venue": "arXiv",
+      "year": 2026,
+      "type": "preprint",
+      "status": "Preprint",
+      "firstAuthor": true,
+      "doi": "10.48550/arxiv.2606.06950",
+      "url": "https://doi.org/10.48550/arxiv.2606.06950",
+      "citations": 0,
+      "tags": []
     },
     {
       "id": "w7140188250",
@@ -100,7 +119,9 @@
       "url": "https://osf.io/preprints",
       "tags": [
         "Federated learning"
-      ]
+      ],
+      "citations": 1,
+      "doi": "10.37044/osf.io/5psfj_v2"
     },
     {
       "id": "w4414100284",
@@ -135,7 +156,8 @@
       ],
       "note": "Selected as a top-ten poster from over 300 submissions at the Mayo Clinic AI Summit; published in Mayo Clinic Proceedings: Digital Health.",
       "doi": "10.1016/j.mcpdig.2025.100291",
-      "url": "https://doi.org/10.1016/j.mcpdig.2025.100291"
+      "url": "https://doi.org/10.1016/j.mcpdig.2025.100291",
+      "citations": 2
     },
     {
       "id": "jiim-2025-raddino",
@@ -155,7 +177,7 @@
         "Screening CT",
         "Foundation models"
       ],
-      "citations": 3
+      "citations": 6
     },
     {
       "id": "w4416613272",
