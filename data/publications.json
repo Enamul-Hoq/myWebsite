@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "note": "Entries with \"pinned\": true are hand-written and are never overwritten by the updater. Everything else may be added or refreshed automatically from OpenAlex.",
   "publications": [
     {
@@ -239,7 +239,10 @@
       "firstAuthor": false,
       "tags": [
         "Clinical data science"
-      ]
+      ],
+      "citations": 1,
+      "doi": "10.1097/01.ccm.0001104400.68566.ec",
+      "url": "https://doi.org/10.1097/01.ccm.0001104400.68566.ec"
     },
     {
       "id": "neurips-2025-diffusion",
