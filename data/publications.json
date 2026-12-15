@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-15",
   "note": "Entries with \"pinned\": true are hand-written and are never overwritten by the updater. Everything else may be added or refreshed automatically from OpenAlex.",
   "publications": [
     {
@@ -177,7 +177,7 @@
         "Screening CT",
         "Foundation models"
       ],
-      "citations": 6
+      "citations": 8
     },
     {
       "id": "w4416613272",
